@@ -1,0 +1,101 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+/* Cho phép phần nội dung chính tự động giãn ra chiếm hết khoảng trống */
+header, 
+section, 
+main {
+    flex: 1 0 auto;
+}
+
+/* Fix Footer nằm sát đáy và xóa sạch Margin thừa */
+footer {
+    flex-shrink: 0;
+    margin-top: 0 !important; /* Xóa margin-top: 5rem của class mt-5 */
+}
+
+.bg-court {
+    background-color: #0d3b2e !important; /* Deep Court Green */
+}
+
+.text-court {
+    color: #0d3b2e !important;
+}
+
+.btn-success {
+    background-color: #0d3b2e !important;
+    border-color: #0d3b2e !important;
+}
+
+.btn-success:hover {
+    background-color: #082920 !important;
+    border-color: #082920 !important;
+}
+
+.hero-section {
+    flex: 1 0 auto;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(rgba(13, 59, 46, 0.85), rgba(13, 59, 46, 0.85)), 
+                url('../Assets/img/LCW-jump-smash-1-scaled.jpg') center/cover no-repeat;
+    color: #ffffff;
+    padding: 80px 0;
+}
+
+
+.card {
+    border: 1px solid #f0f0f0;
+    border-radius: 16px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: contain;
+    background-color: #f8f9fa;
+    padding: 15px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 1.25rem;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    color: #111827;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    min-height: 40px;
+}
+
+.text-success {
+    color: #0d3b2e !important;
+    letter-spacing: -0.5px;
+}
